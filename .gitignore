@@ -1,0 +1,4 @@
+model
+.venv
+dataset
+model_training.ipynb
